@@ -1,0 +1,160 @@
+<li class="primaryContent messageSimple resourceUpdate" id="update-187302" data-author="ForSoft">
+<a href="members/forsoft.349989/" class="avatar Av349989m" data-avatarhtml="true"><img src="data/avatars/m/349/349989.jpg?1490302777" width="96" height="96" alt="ForSoft"></a>
+<article><blockquote class="ugc baseHtml messageText">
+<div class="customResourceFields aboveInfo">
+<dl class="customResourceFieldmc_versions">
+<dt>Tested Minecraft Versions:</dt>
+<dd><ul class="plainList"><li>1.7</li><li>1.8</li><li>1.9</li><li>1.10</li><li>1.11</li><li>1.12</li></ul></dd>
+</dl>
+<dl class="customResourceFieldlanguages">
+<dt>Languages Supported:</dt>
+<dd>German, Spanish, French, Chinese, English</dd>
+</dl>
+</div>
+<img src="https://www.spigotmc.org/attachments/header-jpg.300022/" alt="header.jpg" class="bbCodeImage LbImage" style="">
+<br>
+<br>
+<b>50% sale only today!</b><br>
+<br>
+<iframe width="500" height="300" src="https://www.youtube.com/embed/W7hErN1IeDg?wmode=opaque" frameborder="0" allowfullscreen=""></iframe><br>
+<span style="font-family: 'Courier New'"><br>
+Think about a real or fictional character, the plugin will try to guess who it is. Your players will never get bored again with this plugin!</span><br>
+<br>
+<br>
+<br>
+<br>
+<span style="font-family: 'Courier New'"><span style="font-size: 22px"><br>
+<b>Free version: <a href="https://www.spigotmc.org/resources/minator-this-plugin-reads-your-mind-free-version-psc-support-testserver-clever-ai.50034/" class="internalLink">click here</a></b></span></span><br>
+(The free version is limited! Use the full version for all features)<br>
+<br>
+Support via PM in this forum!<br>
+<br>
+<b><span style="font-size: 22px"><span style="text-decoration: underline">New: <a href="http://pay.forsoft.tk/ForSoftPay/checkout/" target="_blank" class="externalLink" rel="nofollow">Pay with PaySafeCard</a>!</span></span></b><br>
+<br>
+<br>
+<b><span style="text-decoration: underline">
+<img src="https://www.spigotmc.org/attachments/2017-10-07_10-31-28-gif.286294/" alt="2017-10-07_10-31-28.gif" class="bbCodeImage LbImage" style="" data-square="372344">
+</span></b><br>
+<br>
+<b><span style="text-decoration: underline">Video tutorial</span></b><br>
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly" data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">English</span></span></button>
+<div class="SpoilerTarget bbCodeSpoilerText"><iframe width="500" height="300" src="https://www.youtube.com/embed/JEcGm0BRRdU?wmode=opaque" frameborder="0" allowfullscreen=""></iframe></div>
+</div>
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly" data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">German</span></span></button>
+<div class="SpoilerTarget bbCodeSpoilerText"><iframe width="500" height="300" src="https://www.youtube.com/embed/HiV1OXpUvOc?wmode=opaque" frameborder="0" allowfullscreen=""></iframe></div>
+</div>
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly" data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">other languages</span></span></button>
+<div class="SpoilerTarget bbCodeSpoilerText"><iframe width="500" height="300" src="https://www.youtube.com/embed/cmT4HpfTUVs?wmode=opaque" frameborder="0" allowfullscreen=""></iframe></div>
+</div><br>
+<br>
+<span style="font-family: 'Verdana'"><span style="color: rgb(179, 0, 0)"><b>Warning: Don't use leaks! They are not secure and won't work. Buy the orginal here, thank you! <img src="styles/default/xenforo/clear.png" class="mceSmilieSprite mceSmilie1" alt=":)" title="Smile    :)"></b><br>
+</span><br>
+<span style="color: rgb(89, 179, 0)"><b>Please update your plugin at least to version 2.8. Thank you! <img src="styles/default/xenforo/clear.png" class="mceSmilieSprite mceSmilie1" alt=":)" title="Smile    :)"></b></span></span><br>
+<br>
+<span style="text-decoration: underline"><b>Languages</b></span><br>
+The Questions are avaible in English, German, French and Spanish. You can set your language in the config (see below).<br>
+Also, you can <b>translate every message </b>into your own language.<br>
+<br>
+(Want questions in another language? Contact me!)<br>
+<br>
+<br>
+<span style="text-decoration: underline"><b>How it works</b></span><br>
+We (ForSoft) are providing a big cloud to process your answers very quickly. With a very clever <b>AI </b>(artificial intelligence) we are in a position to choose your character from a very huge database very fast. The AI will improve itself every game! Nearly every (famous) person is known,<br>
+independently of your language.<br>
+<b>You don't believe? Contact me via PM to get access to the testserver!</b><br>
+<br>
+<br>
+<span style="text-decoration: underline"><b>Setup</b></span><br>
+We like simple setups! This plugin is ready to run out of the box! Just drag and drop the plugin to the plugin folder - finish! If you want to, you can configure some simple things in the config, but you do not have to do that.<br>
+Also, we hate permissions. The plugin don't need any permissions and can be simply used by every player on your server.<br>
+<br>
+<b>Also, we will automaticly send you a PM (private message) to you atfer you purchase this plugin with a simple instruction how to setup Minator on your server!</b><br>
+<br>
+<span style="text-decoration: underline"><b>Features</b></span><br>
+<ul>
+<li>Lightweight and simple to use</li>
+<li>no external dependencies</li>
+<li>good code quality</li>
+<li>fun to play</li>
+<li>strong and fast backend</li>
+<li>many languages</li>
+</ul><span style="text-decoration: underline"><b><br>
+<span style="text-decoration: underline"><b>Reasons to buy the plugin</b></span></b></span><br>
+<ul>
+<li>unique plugin on spigot</li>
+<li>awesome PM support</li>
+<li>access to all updates</li>
+<li>your suggestions are implemented</li>
+</ul><span style="text-decoration: underline"><b><br>
+<br>
+Commands</b></span><br>
+We hate complex commands. So there is only <b>one command</b> and all other things are done in a <b>very simple GUI</b>! That's nice, isn't it?<br>
+<br>
+Just type <b>/minator</b> to open the GUI!<br>
+Do you wan't to click an NPC to open the GUI? No Problem!<br>
+Just install a free plugin like <a href="https://www.spigotmc.org/resources/commandnpc.40295/" class="internalLink">CommandNPC</a> and link the /minator command!<br>
+<br>
+To reload config, type <b>/minator rl</b>.<br>
+<br>
+<span style="text-decoration: underline"><b>Config</b></span><br>
+We love simple configs! So the config of Minator is very simple and preconfigured. Take a look into it!<br>
+<br>
+<div class="ToggleTriggerAnchor bbCodeSpoilerContainer">
+<button type="button" class="button bbCodeSpoilerButton ToggleTrigger Tooltip JsOnly" data-target="> .SpoilerTarget"><span>Spoiler: <span class="SpoilerTitle">Config</span></span></button>
+<div class="SpoilerTarget bbCodeSpoilerText">
+<div class="bbCodeBlock bbCodeCode">
+<div class="type">Code (Text):</div>
+<div class="code">#Minator by ForSoft<br>
+#Current servers: de, fr, en, es, cn<br>
+server: 'en'<br>
+<br>
+text:<br>
+&nbsp; &nbsp; inventory_name: 'Minator GUI'<br>
+&nbsp; &nbsp; name: 'Minator'<br>
+&nbsp; &nbsp; tutorial: 'Think about a real or fictional character!'<br>
+&nbsp; &nbsp; start: 'Start'<br>
+&nbsp; &nbsp; loading_text: 'Loading...'<br>
+&nbsp; &nbsp; 'yes': 'Yes'<br>
+&nbsp; &nbsp; 'no': 'No'<br>
+&nbsp; &nbsp; dontknow: 'Do not know'<br>
+&nbsp; &nbsp; probably: 'Probably'<br>
+&nbsp; &nbsp; probablynot: 'Probably not'<br>
+&nbsp; &nbsp; notfound: 'Sorry, I do not know your person!'<br>
+&nbsp; &nbsp; loading_symbol: '...'<br>
+&nbsp; &nbsp; question_number: 'Question:'<br>
+&nbsp; &nbsp; no_description: 'No description available'<br>
+&nbsp; &nbsp; i_think_of: 'I think of:'<br>
+&nbsp;</div>
+</div></div>
+</div><br>
+<b><span style="text-decoration: underline">Pictures</span></b><br>
+<br>
+<img src="https://www.spigotmc.org/attachments/1-png.280408/" alt="1.PNG" class="bbCodeImage LbImage" style="" data-square="441518">
+<img src="https://www.spigotmc.org/attachments/2-png.280409/" alt="2.PNG" class="bbCodeImage LbImage" style="" data-square="414190">
+<img src="https://www.spigotmc.org/attachments/3-png.280410/" alt="3.PNG" class="bbCodeImage LbImage" style="" data-square="414190">
+<img src="https://www.spigotmc.org/attachments/4-png.280411/" alt="4.PNG" class="bbCodeImage LbImage" style="">
+<img src="https://www.spigotmc.org/attachments/5-png.280412/" alt="5.PNG" class="bbCodeImage LbImage" style="">
+<br>
+<br>
+<br>
+<b><span style="color: #ff4d4d">Important: This resource needs connection to the internet to connect to our cloud and process your answers!</span></b>
+</blockquote></article>
+<div class="messageMeta">
+<span class="privateControls">
+<a href="resources/50-sale-minator-this-plugin-reads-your-mind-psc-support-testserver-clever-ai.47108/report-update?resource_update_id=187302" class="OverlayTrigger item control report" data-cacheoverlay="false"><span></span>Report</a>
+</span>
+<span class="publicControls">
+<a href="resources/50-sale-minator-this-plugin-reads-your-mind-psc-support-testserver-clever-ai.47108/like-update?resource_update_id=187302" class="item control LikeLink like" data-container="#likes-update-187302"><span></span><span class="LikeLabel">Like</span></a>
+</span>
+</div>
+<div id="likes-update-187302">
+<div class="likesSummary secondaryContent">
+<span class="LikeText">
+<a href="members/pyrrh4.70459/" class="username" dir="auto">PYRRH4</a>, <a href="members/thedevelon.160393/" class="username" dir="auto">TheDevelon</a>, <a href="members/pandugamer.175682/" class="username" dir="auto">PanduGamer</a> and <a href="resources/50-sale-minator-this-plugin-reads-your-mind-psc-support-testserver-clever-ai.47108/update-likes?resource_update_id=187302" class="OverlayTrigger">3 others</a> like this.
+</span>
+</div>
+</div>
+</li>
